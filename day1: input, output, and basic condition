@@ -1,0 +1,11 @@
+name = input("Enter your name: ")
+age = int(input("Enter your age: "))
+
+if age >= 18:
+  status = "Adults"
+else:
+  status ="Minor"
+
+print("Hello", name)
+print("You are an", status)
+printt("Next year you will be", age +1)
